@@ -1,0 +1,8 @@
+{
+  "name": "Remix SesaraMahjong",
+  "description": "Game Riichi Mahjong online multiplayer real-time dengan sistem ranking, matchmaking otomatis, room kustom, dan panduan aturan lengkap beserta ilustrasi visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
